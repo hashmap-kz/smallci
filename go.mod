@@ -1,12 +1,12 @@
 module github.com/hashmap-kz/smallci
 
-go 1.25.0
+go 1.26
 
 require (
 	github.com/charmbracelet/bubbles v1.0.1
 	github.com/charmbracelet/bubbletea v1.3.11
 	github.com/charmbracelet/lipgloss v1.1.1
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli/v3 v3.15.2
 	sigs.k8s.io/yaml v1.6.0
 )
 
